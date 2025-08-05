@@ -1,13 +1,26 @@
 [package]
-name = "rahul_rust_test"
+name = "rahul_chavan_tds_calculator"
 version = "0.1.0"
 edition = "2024"
-
+authors = ["Rahul Chavan <rcsofttech85@gmail.com>"]
+description = "A tds calculator built in Rust."
+license = "MIT"
+repository = "https://github.com/rcsofttech85/tds-calculator"
+readme = "README.md"
+keywords = ["rust", "learning"]
+categories = ["development-tools"]
 
 [dependencies]
 
 [profile.dev]
 opt-level = 1
+debug = true
+overflow-checks = true
+incremental = true
 
 [profile.release]
 opt-level = 3
+lto = true
+codegen-units = 1
+strip = "symbols"
+panic = "abort"
